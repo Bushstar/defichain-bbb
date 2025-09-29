@@ -1,0 +1,16 @@
+{
+  "name": "defichain-bbb",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node ./src/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "bitcoin-core": "^5.0.0",
+    "zeromq": "^6.5.0"
+  }
+}
